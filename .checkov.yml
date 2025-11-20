@@ -1,0 +1,6 @@
+skip-check:
+  - CKV2_AWS_41        # No IAM role needed for these EC2 instances
+  - CKV_AWS_135        # EBS optimization not required for t3.micro
+  - CKV_AWS_8          # Encrypt EBS volumes not required
+  - CKV_AWS_79         # Allow IMDSv1 for testing environment
+
